@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Code With Jishan</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <div class="logo">CodeWithJishan</div>
+<div class="hamburger" onclick="toggleSidebar()">
+  ☰
+</div>
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">HTML</a>
+    <a href="#">CSS</a>
+    <a href="#">JS</a>
+  </nav>
+
+  <div class="auth">
+    <a href="login.html">Login</a>
+  </div>
+
+</header>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Tutorial</h3>
+    <div class="menu-items">
+      <a href="introduction.html">Introduction</a>
+      <a href="#">Working</a>
+      <a href="#">Installation</a>
+      <a href="#">Execution</a>
+      <a href="#">Page Structure</a>
+      <a href="#">Tags</a>
+      <a href="#">Elements</a>
+      <a href="#">Attributes</a>
+      <a href="#">Comments</a>
+      <a href="#">Id & Classes</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Basic Tags</h3>
+    <div class="menu-items">
+      <a href="#">Skeletal Tags</a>
+      <a href="#">Heading Tags</a>
+      <a href="#">Paragraph Tag</a>
+      <a href="#">Horizontal Line Tag</a>
+      <a href="#">Line Break Tag</a>
+      <a href="#">Anchor Tag</a>
+      <a href="#">Image Tag</a>
+      <a href="#">Pre Tag</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ Inline & Block Elements</h3>
+    <div class="menu-items">
+      <a href="#">Inline Elements</a>
+      <a href="#">Block Elements</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Lists</h3>
+    <div class="menu-items">
+      <a href="#">Lists</a>
+      <a href="#">Unordered List</a>
+      <a href="#">Ordered List</a>
+      <a href="#">Definition Lists</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Tables</h3>
+    <div class="menu-items">
+      <a href="#">Tables</a>
+      <a href="#">More on Tables</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Forms</h3>
+    <div class="menu-items">
+      <a href="#">Introduction to HTML Forms</a>
+      <a href="#">Input Types</a>
+      <a href="#">Textarea & Select</a>
+      <a href="#">More on forms</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ Head Elements</h3>
+    <div class="menu-items">
+      <a href="#">Meta Tags</a>
+      <a href="#">Link & Script Tags</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ HTML Media</h3>
+    <div class="menu-items">
+      <a href="#">Video & Audio Tags</a>
+      <a href="#">SVG in HTML</a>
+      <a href="#">iFrames in HTML</a>
+    </div>
+
+    <h3 onclick="toggleMenu(this)">▶ Miscellaneous Tags</h3>
+    <div class="menu-items">
+      <a href="#">Code Tag</a>
+      <a href="#">Semantic Tags</a>
+      <a href="#">Canvas</a>
+      <a href="#">Global Attributes</a>
+      <a href="#">Entities</a>
+      <a href="#">Quotation Tag</a>
+      <a href="#">Obsolete HTML Tags</a>
+      <a href="#">Character Sets</a>
+    </div>
+
+  </div>
+
+  <!-- CONTENT (future use) -->
+  <div class="content">
+    <h2>Welcome to Dashboard</h2>
+    <p>Select a topic from sidebar</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="ui.js"></script>
+
+</body>
+</html>

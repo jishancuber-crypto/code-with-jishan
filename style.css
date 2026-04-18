@@ -1,0 +1,180 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* BODY */
+body {
+  background: #0b132b;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #020617;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #3a86ff;
+}
+
+/* LINKS */
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+
+/* LOGIN BUTTON */
+.auth a {
+  text-decoration: none;
+  background: #3a86ff;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+}
+
+/* MAIN LAYOUT */
+.container {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 60px);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 265px;
+  background: #020617;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+/* MENU */
+.sidebar h3 {
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+/* MENU ITEMS */
+.menu-items {
+  display: none;
+  margin-left: 10px;
+}
+
+.menu-items a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 5px 0;
+}
+
+.menu-items a:hover {
+  color: #3a86ff;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* LOGIN CARD (ONLY LOGIN PAGE USE) */
+.card {
+  width: 320px;
+  padding: 25px;
+  background: #020617;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  text-align: center;
+
+  /* center only for login page */
+  margin: 100px auto;
+}
+
+/* INPUT */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* BUTTON */
+.card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #3a86ff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #265df2;
+}
+.nav-links {
+  display: flex;
+  gap: 25px;  
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 0.5px; /* optional nice look */
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #3a86ff;
+}
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+/* mobile only */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: absolute;
+    left: -260px;
+    top: 60px;
+    height: 100%;
+    transition: 0.3s;
+    z-index: 999;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+}
